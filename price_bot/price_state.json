@@ -9,8 +9,8 @@
     "claimed_old_eur": null,
     "bf_status": "NORMAL",
     "is_in_stock": true,
-    "stock_reason": "JSON-LD (instock)",
-    "last_checked": "2026-11-30 19:36:09"
+    "stock_reason": "IN_STOCK",
+    "last_checked": "2026-12-01 04:48:21"
   },
   "aeg_ffb73527zm::Техномаркет (София)": {
     "appliance_id": "aeg_ffb73527zm",
@@ -23,7 +23,7 @@
     "bf_status": "NORMAL",
     "is_in_stock": true,
     "stock_reason": "IN_STOCK",
-    "last_checked": "2026-11-30 19:36:09"
+    "last_checked": "2026-12-01 04:48:21"
   },
   "aeg_ffb73527zm::Зора (София)": {
     "appliance_id": "aeg_ffb73527zm",
@@ -36,7 +36,7 @@
     "bf_status": "NORMAL",
     "is_in_stock": true,
     "stock_reason": "JSON-LD (instock)",
-    "last_checked": "2026-11-30 19:36:09"
+    "last_checked": "2026-12-01 04:48:21"
   },
   "aeg_ffb73527zm::Техмарт (София)": {
     "appliance_id": "aeg_ffb73527zm",
@@ -49,7 +49,7 @@
     "bf_status": "NORMAL",
     "is_in_stock": true,
     "stock_reason": "JSON-LD (instock)",
-    "last_checked": "2026-11-30 19:36:09"
+    "last_checked": "2026-12-01 04:48:21"
   },
   "aeg_ffb73527zm::eMAG Шоурум (София)": {
     "appliance_id": "aeg_ffb73527zm",
@@ -75,7 +75,7 @@
     "bf_status": "ABOVE_OCTOBER",
     "is_in_stock": true,
     "stock_reason": "IN_STOCK",
-    "last_checked": "2026-11-30 19:36:09"
+    "last_checked": "2026-12-01 04:48:21"
   },
   "haier_xf_1c3tb1::Технополис (София) [Инокс FX]": {
     "appliance_id": "haier_xf_1c3tb1",
@@ -88,7 +88,7 @@
     "bf_status": "ABOVE_OCTOBER",
     "is_in_stock": true,
     "stock_reason": "IN_STOCK",
-    "last_checked": "2026-11-30 19:36:09"
+    "last_checked": "2026-12-01 04:48:21"
   },
   "haier_xf_1c3tb1::eMAG Шоурум (София) [Бяла FW]": {
     "appliance_id": "haier_xf_1c3tb1",
@@ -114,20 +114,20 @@
     "bf_status": "NORMAL",
     "is_in_stock": true,
     "stock_reason": "IN_STOCK",
-    "last_checked": "2026-11-30 19:36:09"
+    "last_checked": "2026-12-01 04:48:21"
   },
   "aeg_lwr98165nxe::Техномаркет (София)": {
     "appliance_id": "aeg_lwr98165nxe",
     "appliance_name": "AEG Series 9000 LWR98165NXE (10/6 кг, 1600 об/мин, SensiDry термопомпа, Клас A/B, Wi-Fi)",
     "store": "Техномаркет (София)",
     "url": "https://www.technomarket.bg/sushilnq/aeg-lwr98165nxe-09228577",
-    "price_eur": 1539.0,
-    "price_bgn": 3010.02,
+    "price_eur": 1549.0,
+    "price_bgn": 3029.58,
     "claimed_old_eur": null,
-    "bf_status": "NORMAL",
+    "bf_status": "ABOVE_OCTOBER",
     "is_in_stock": true,
     "stock_reason": "IN_STOCK",
-    "last_checked": "2026-11-30 19:36:09"
+    "last_checked": "2026-12-01 04:48:21"
   },
   "aeg_lwr98165nxe::Зора (София)": {
     "appliance_id": "aeg_lwr98165nxe",
@@ -140,7 +140,7 @@
     "bf_status": "NORMAL",
     "is_in_stock": true,
     "stock_reason": "JSON-LD (instock)",
-    "last_checked": "2026-11-30 19:36:09"
+    "last_checked": "2026-12-01 04:48:21"
   },
   "aeg_lwr98165nxe::Техномикс (София)": {
     "appliance_id": "aeg_lwr98165nxe",
@@ -153,7 +153,7 @@
     "bf_status": "ABOVE_OCTOBER",
     "is_in_stock": true,
     "stock_reason": "JSON-LD (instock)",
-    "last_checked": "2026-11-30 19:36:09"
+    "last_checked": "2026-12-01 04:48:21"
   },
   "aeg_lwr98165nxe::Техмарт (София)": {
     "appliance_id": "aeg_lwr98165nxe",
@@ -166,7 +166,7 @@
     "bf_status": "NORMAL",
     "is_in_stock": true,
     "stock_reason": "JSON-LD (instock)",
-    "last_checked": "2026-11-30 19:36:09"
+    "last_checked": "2026-12-01 04:48:21"
   },
   "aeg_lwr98165nxe::Вимакс (София)": {
     "appliance_id": "aeg_lwr98165nxe",
@@ -179,7 +179,7 @@
     "bf_status": "NORMAL",
     "is_in_stock": true,
     "stock_reason": "JSON-LD (instock)",
-    "last_checked": "2026-11-30 19:36:09"
+    "last_checked": "2026-12-01 04:48:21"
   },
   "aeg_lwr98165nxe::Релакс Техно (София)": {
     "appliance_id": "aeg_lwr98165nxe",
@@ -192,7 +192,7 @@
     "bf_status": "NORMAL",
     "is_in_stock": true,
     "stock_reason": "JSON-LD (instock)",
-    "last_checked": "2026-11-30 19:36:09"
+    "last_checked": "2026-12-01 04:48:21"
   },
   "aeg_lwr98165nxe::eMAG Шоурум (София)": {
     "appliance_id": "aeg_lwr98165nxe",
@@ -218,7 +218,7 @@
     "bf_status": "NORMAL",
     "is_in_stock": true,
     "stock_reason": "JSON-LD (instock)",
-    "last_checked": "2026-11-30 19:36:09"
+    "last_checked": "2026-12-01 04:48:21"
   },
   "haier_hw90_b14939_s8s::Технополис (София)": {
     "appliance_id": "haier_hw90_b14939_s8s",
@@ -231,7 +231,7 @@
     "bf_status": "NORMAL",
     "is_in_stock": true,
     "stock_reason": "IN_STOCK",
-    "last_checked": "2026-11-30 19:36:09"
+    "last_checked": "2026-12-01 04:48:21"
   },
   "haier_hw90_b14939_s8s::eMAG Шоурум (София)": {
     "appliance_id": "haier_hw90_b14939_s8s",
@@ -257,20 +257,20 @@
     "bf_status": "NORMAL",
     "is_in_stock": true,
     "stock_reason": "IN_STOCK",
-    "last_checked": "2026-11-30 19:36:09"
+    "last_checked": "2026-12-01 04:48:21"
   },
   "samsung_ww90cgc04dable::Техномаркет (София)": {
     "appliance_id": "samsung_ww90cgc04dable",
     "appliance_name": "Samsung WW90CGC04DABLE (9 кг, 1400 об/мин, 55 см дълбочина, EcoBubble, SmartThings, Клас A)",
     "store": "Техномаркет (София)",
     "url": "https://www.technomarket.bg/peralni/samsung-ww90cgc04dable-09218177",
-    "price_eur": 519.0,
-    "price_bgn": 1015.08,
-    "claimed_old_eur": 551.68,
+    "price_eur": 551.68,
+    "price_bgn": 1078.99,
+    "claimed_old_eur": null,
     "bf_status": "NORMAL",
     "is_in_stock": true,
     "stock_reason": "IN_STOCK",
-    "last_checked": "2026-11-30 19:36:09"
+    "last_checked": "2026-12-01 04:48:21"
   },
   "samsung_ww90cgc04dable::Зора (София)": {
     "appliance_id": "samsung_ww90cgc04dable",
@@ -283,7 +283,7 @@
     "bf_status": "NORMAL",
     "is_in_stock": true,
     "stock_reason": "JSON-LD (instock)",
-    "last_checked": "2026-11-30 19:36:09"
+    "last_checked": "2026-12-01 04:48:21"
   },
   "samsung_ww90cgc04dable::Техномикс (София)": {
     "appliance_id": "samsung_ww90cgc04dable",
@@ -296,7 +296,7 @@
     "bf_status": "NORMAL",
     "is_in_stock": true,
     "stock_reason": "JSON-LD (instock)",
-    "last_checked": "2026-11-30 19:36:09"
+    "last_checked": "2026-12-01 04:48:21"
   },
   "samsung_ww90cgc04dable::Техмарт (София)": {
     "appliance_id": "samsung_ww90cgc04dable",
@@ -309,7 +309,7 @@
     "bf_status": "NORMAL",
     "is_in_stock": true,
     "stock_reason": "JSON-LD (instock)",
-    "last_checked": "2026-11-30 19:36:09"
+    "last_checked": "2026-12-01 04:48:21"
   },
   "samsung_ww90cgc04dable::eMAG Шоурум (София)": {
     "appliance_id": "samsung_ww90cgc04dable",
@@ -335,7 +335,7 @@
     "bf_status": "NORMAL",
     "is_in_stock": true,
     "stock_reason": "IN_STOCK",
-    "last_checked": "2026-11-30 19:36:09"
+    "last_checked": "2026-12-01 04:48:21"
   },
   "bosch_wgg244z5by::Техномикс (София) [Z5BY]": {
     "appliance_id": "bosch_wgg244z5by",
@@ -348,7 +348,7 @@
     "bf_status": "NORMAL",
     "is_in_stock": true,
     "stock_reason": "JSON-LD (instock)",
-    "last_checked": "2026-11-30 19:36:09"
+    "last_checked": "2026-12-01 04:48:21"
   },
   "bosch_wgg244z5by::Вимакс (София) [Z5BY]": {
     "appliance_id": "bosch_wgg244z5by",
@@ -361,7 +361,7 @@
     "bf_status": "NORMAL",
     "is_in_stock": true,
     "stock_reason": "IN_STOCK",
-    "last_checked": "2026-11-30 19:36:09"
+    "last_checked": "2026-12-01 04:48:21"
   },
   "bosch_wgg244z5by::Релакс Техно (София) [Z5BY]": {
     "appliance_id": "bosch_wgg244z5by",
@@ -374,7 +374,7 @@
     "bf_status": "NORMAL",
     "is_in_stock": true,
     "stock_reason": "JSON-LD (instock)",
-    "last_checked": "2026-11-30 19:36:09"
+    "last_checked": "2026-12-01 04:48:21"
   },
   "bosch_wgg244z5by::Техномаркет (София) [Z2BY]": {
     "appliance_id": "bosch_wgg244z5by",
@@ -387,7 +387,7 @@
     "bf_status": "REAL_DEAL",
     "is_in_stock": true,
     "stock_reason": "IN_STOCK",
-    "last_checked": "2026-11-30 19:36:09"
+    "last_checked": "2026-12-01 04:48:21"
   },
   "bosch_wgg244z5by::Зора (София) [Z2BY]": {
     "appliance_id": "bosch_wgg244z5by",
@@ -400,7 +400,7 @@
     "bf_status": "REAL_DEAL",
     "is_in_stock": true,
     "stock_reason": "JSON-LD (instock)",
-    "last_checked": "2026-11-30 19:36:09"
+    "last_checked": "2026-12-01 04:48:21"
   },
   "bosch_wgg244z5by::Техмарт (София) [Z2BY]": {
     "appliance_id": "bosch_wgg244z5by",
@@ -413,7 +413,7 @@
     "bf_status": "REAL_DEAL",
     "is_in_stock": true,
     "stock_reason": "JSON-LD (instock)",
-    "last_checked": "2026-11-30 19:36:09"
+    "last_checked": "2026-12-01 04:48:21"
   },
   "bosch_wgg244z5by::Вимакс (София) [Z2BY]": {
     "appliance_id": "bosch_wgg244z5by",
@@ -426,7 +426,7 @@
     "bf_status": "NORMAL",
     "is_in_stock": true,
     "stock_reason": "IN_STOCK",
-    "last_checked": "2026-11-30 19:36:09"
+    "last_checked": "2026-12-01 04:48:21"
   },
   "bosch_wgg244z5by::eMAG Шоурум (София) [Z2BY]": {
     "appliance_id": "bosch_wgg244z5by",
@@ -452,7 +452,7 @@
     "bf_status": "NORMAL",
     "is_in_stock": true,
     "stock_reason": "JSON-LD (instock)",
-    "last_checked": "2026-11-30 19:36:09"
+    "last_checked": "2026-12-01 04:48:21"
   },
   "lg_f4wr509sww::Технополис (София)": {
     "appliance_id": "lg_f4wr509sww",
@@ -465,7 +465,7 @@
     "bf_status": "NORMAL",
     "is_in_stock": true,
     "stock_reason": "IN_STOCK",
-    "last_checked": "2026-11-30 19:36:09"
+    "last_checked": "2026-12-01 04:48:21"
   },
   "lg_f4wr509sww::Техномаркет (София)": {
     "appliance_id": "lg_f4wr509sww",
@@ -478,7 +478,7 @@
     "bf_status": "REAL_DEAL",
     "is_in_stock": true,
     "stock_reason": "IN_STOCK",
-    "last_checked": "2026-11-30 19:36:09"
+    "last_checked": "2026-12-01 04:48:21"
   },
   "lg_f4wr509sww::Техмарт (София)": {
     "appliance_id": "lg_f4wr509sww",
@@ -491,7 +491,7 @@
     "bf_status": "NORMAL",
     "is_in_stock": true,
     "stock_reason": "JSON-LD (instock)",
-    "last_checked": "2026-11-30 19:36:09"
+    "last_checked": "2026-12-01 04:48:21"
   },
   "lg_f4wr509sww::eMAG Шоурум (София)": {
     "appliance_id": "lg_f4wr509sww",
@@ -530,7 +530,7 @@
     "bf_status": "REAL_DEAL",
     "is_in_stock": true,
     "stock_reason": "JSON-LD (instock)",
-    "last_checked": "2026-11-30 19:36:09"
+    "last_checked": "2026-12-01 04:48:21"
   },
   "samsung_dv90dg6845::Технополис (София) [LKU4 Бяла]": {
     "appliance_id": "samsung_dv90dg6845",
@@ -543,7 +543,7 @@
     "bf_status": "REAL_DEAL",
     "is_in_stock": true,
     "stock_reason": "IN_STOCK",
-    "last_checked": "2026-11-30 19:36:09"
+    "last_checked": "2026-12-01 04:48:21"
   },
   "samsung_dv90dg6845::Технополис (София) [LBU4 Черна]": {
     "appliance_id": "samsung_dv90dg6845",
@@ -556,7 +556,7 @@
     "bf_status": "NORMAL",
     "is_in_stock": true,
     "stock_reason": "IN_STOCK",
-    "last_checked": "2026-11-30 19:36:09"
+    "last_checked": "2026-12-01 04:48:21"
   },
   "samsung_dv90dg6845::Технополис (София) [LHU4 Бяла]": {
     "appliance_id": "samsung_dv90dg6845",
@@ -569,7 +569,7 @@
     "bf_status": "NORMAL",
     "is_in_stock": true,
     "stock_reason": "IN_STOCK",
-    "last_checked": "2026-11-30 19:36:09"
+    "last_checked": "2026-12-01 04:48:21"
   },
   "samsung_dv90dg6845::Техномаркет (София) [LKU4 Бяла]": {
     "appliance_id": "samsung_dv90dg6845",
@@ -582,7 +582,7 @@
     "bf_status": "REAL_DEAL",
     "is_in_stock": true,
     "stock_reason": "IN_STOCK",
-    "last_checked": "2026-11-30 19:36:09"
+    "last_checked": "2026-12-01 04:48:21"
   },
   "samsung_dv90dg6845::Техномаркет (София) [LBU4 Черна]": {
     "appliance_id": "samsung_dv90dg6845",
@@ -595,7 +595,7 @@
     "bf_status": "NORMAL",
     "is_in_stock": true,
     "stock_reason": "IN_STOCK",
-    "last_checked": "2026-11-30 19:36:09"
+    "last_checked": "2026-12-01 04:48:21"
   },
   "samsung_dv90dg6845::Зора (София) [LKU4 Бяла]": {
     "appliance_id": "samsung_dv90dg6845",
@@ -608,7 +608,7 @@
     "bf_status": "NORMAL",
     "is_in_stock": true,
     "stock_reason": "JSON-LD (instock)",
-    "last_checked": "2026-11-30 19:36:09"
+    "last_checked": "2026-12-01 04:48:21"
   },
   "samsung_dv90dg6845::Техномикс (София) [LBU4 Черна]": {
     "appliance_id": "samsung_dv90dg6845",
@@ -621,7 +621,7 @@
     "bf_status": "NORMAL",
     "is_in_stock": true,
     "stock_reason": "JSON-LD (instock)",
-    "last_checked": "2026-11-30 19:36:09"
+    "last_checked": "2026-12-01 04:48:21"
   },
   "samsung_dv90dg6845::Техмарт (София) [LHU4 Бяла]": {
     "appliance_id": "samsung_dv90dg6845",
@@ -634,7 +634,7 @@
     "bf_status": "NORMAL",
     "is_in_stock": true,
     "stock_reason": "JSON-LD (instock)",
-    "last_checked": "2026-11-30 19:36:09"
+    "last_checked": "2026-12-01 04:48:21"
   },
   "samsung_dv90dg6845::Техмарт (София) [LBU4 Черна]": {
     "appliance_id": "samsung_dv90dg6845",
@@ -647,7 +647,7 @@
     "bf_status": "OUT_OF_STOCK",
     "is_in_stock": false,
     "stock_reason": "JSON-LD (outofstock)",
-    "last_checked": "2026-11-30 19:36:09"
+    "last_checked": "2026-12-01 04:48:21"
   },
   "samsung_dv90dg6845::eMAG Шоурум (София) [LKU4 Бяла]": {
     "appliance_id": "samsung_dv90dg6845",
@@ -673,33 +673,33 @@
     "bf_status": "NORMAL",
     "is_in_stock": true,
     "stock_reason": "IN_STOCK",
-    "last_checked": "2026-11-30 19:36:09"
+    "last_checked": "2026-12-01 04:48:21"
   },
   "bosch_wth85209by::Техномаркет (София)": {
     "appliance_id": "bosch_wth85209by",
     "appliance_name": "Bosch Serie 4 WTH85209BY (8 кг, 59.8x61x84.2 см, EasyClean долен филтър, AutoDry, 63 dB)",
     "store": "Техномаркет (София)",
     "url": "https://www.technomarket.bg/sushilni/bosch-wth85209by-09236649",
-    "price_eur": 579.0,
-    "price_bgn": 1132.43,
+    "price_eur": 649.0,
+    "price_bgn": 1269.33,
     "claimed_old_eur": null,
     "bf_status": "NORMAL",
     "is_in_stock": true,
     "stock_reason": "IN_STOCK",
-    "last_checked": "2026-11-30 19:36:09"
+    "last_checked": "2026-12-01 04:48:21"
   },
   "bosch_wth85209by::Зора (София)": {
     "appliance_id": "bosch_wth85209by",
     "appliance_name": "Bosch Serie 4 WTH85209BY (8 кг, 59.8x61x84.2 см, EasyClean долен филтър, AutoDry, 63 dB)",
     "store": "Зора (София)",
     "url": "https://zora.bg/product/wth85209by-8-kg-d-bial",
-    "price_eur": 579.0,
-    "price_bgn": 1132.43,
+    "price_eur": 649.0,
+    "price_bgn": 1269.33,
     "claimed_old_eur": null,
     "bf_status": "NORMAL",
     "is_in_stock": true,
     "stock_reason": "JSON-LD (instock)",
-    "last_checked": "2026-11-30 19:36:09"
+    "last_checked": "2026-12-01 04:48:21"
   },
   "bosch_wth85209by::Техмарт (София)": {
     "appliance_id": "bosch_wth85209by",
@@ -712,7 +712,7 @@
     "bf_status": "NORMAL",
     "is_in_stock": true,
     "stock_reason": "JSON-LD (instock)",
-    "last_checked": "2026-11-30 19:36:09"
+    "last_checked": "2026-12-01 04:48:21"
   },
   "bosch_wth85209by::Вимакс (София)": {
     "appliance_id": "bosch_wth85209by",
@@ -725,7 +725,7 @@
     "bf_status": "ABOVE_OCTOBER",
     "is_in_stock": true,
     "stock_reason": "IN_STOCK",
-    "last_checked": "2026-11-30 19:36:09"
+    "last_checked": "2026-12-01 04:48:21"
   },
   "bosch_wth85209by::Релакс Техно (София)": {
     "appliance_id": "bosch_wth85209by",
@@ -738,7 +738,7 @@
     "bf_status": "NORMAL",
     "is_in_stock": true,
     "stock_reason": "JSON-LD (instock)",
-    "last_checked": "2026-11-30 19:36:09"
+    "last_checked": "2026-12-01 04:48:21"
   },
   "bosch_wth85209by::eMAG Шоурум (София)": {
     "appliance_id": "bosch_wth85209by",
@@ -764,7 +764,7 @@
     "bf_status": "NORMAL",
     "is_in_stock": true,
     "stock_reason": "JSON-LD (instock)",
-    "last_checked": "2026-11-30 19:36:09"
+    "last_checked": "2026-12-01 04:48:21"
   },
   "bosch_wqg24101by::Технополис (София)": {
     "appliance_id": "bosch_wqg24101by",
@@ -777,33 +777,33 @@
     "bf_status": "NORMAL",
     "is_in_stock": true,
     "stock_reason": "IN_STOCK",
-    "last_checked": "2026-11-30 19:36:09"
+    "last_checked": "2026-12-01 04:48:21"
   },
   "bosch_wqg24101by::Техномаркет (София)": {
     "appliance_id": "bosch_wqg24101by",
     "appliance_name": "Bosch Serie 6 WQG24101BY (9 кг, 59.8x61x84.2 см, EasyClean долен филтър, AutoDry)",
     "store": "Техномаркет (София)",
     "url": "https://www.technomarket.bg/sushilni/bosch-wqg24101by-09232065",
-    "price_eur": 669.0,
-    "price_bgn": 1308.45,
+    "price_eur": 739.0,
+    "price_bgn": 1445.36,
     "claimed_old_eur": null,
     "bf_status": "NORMAL",
     "is_in_stock": true,
     "stock_reason": "IN_STOCK",
-    "last_checked": "2026-11-30 19:36:09"
+    "last_checked": "2026-12-01 04:48:21"
   },
   "bosch_wqg24101by::Зора (София)": {
     "appliance_id": "bosch_wqg24101by",
     "appliance_name": "Bosch Serie 6 WQG24101BY (9 кг, 59.8x61x84.2 см, EasyClean долен филтър, AutoDry)",
     "store": "Зора (София)",
     "url": "https://zora.bg/product/wqg24101by-9-kg-a-byal",
-    "price_eur": 669.0,
-    "price_bgn": 1308.45,
+    "price_eur": 766.43,
+    "price_bgn": 1499.01,
     "claimed_old_eur": null,
-    "bf_status": "NORMAL",
+    "bf_status": "ABOVE_OCTOBER",
     "is_in_stock": true,
     "stock_reason": "JSON-LD (instock)",
-    "last_checked": "2026-11-30 19:36:09"
+    "last_checked": "2026-12-01 04:48:21"
   },
   "bosch_wqg24101by::Техномикс (София)": {
     "appliance_id": "bosch_wqg24101by",
@@ -816,7 +816,7 @@
     "bf_status": "ABOVE_OCTOBER",
     "is_in_stock": true,
     "stock_reason": "JSON-LD (instock)",
-    "last_checked": "2026-11-30 19:36:09"
+    "last_checked": "2026-12-01 04:48:21"
   },
   "bosch_wqg24101by::Вимакс (София)": {
     "appliance_id": "bosch_wqg24101by",
@@ -829,7 +829,7 @@
     "bf_status": "NORMAL",
     "is_in_stock": true,
     "stock_reason": "IN_STOCK",
-    "last_checked": "2026-11-30 19:36:09"
+    "last_checked": "2026-12-01 04:48:21"
   },
   "bosch_wqg24101by::Релакс Техно (София)": {
     "appliance_id": "bosch_wqg24101by",
@@ -842,7 +842,7 @@
     "bf_status": "NORMAL",
     "is_in_stock": true,
     "stock_reason": "JSON-LD (instock)",
-    "last_checked": "2026-11-30 19:36:09"
+    "last_checked": "2026-12-01 04:48:21"
   },
   "bosch_wqg24101by::eMAG Шоурум (София)": {
     "appliance_id": "bosch_wqg24101by",
@@ -868,7 +868,7 @@
     "bf_status": "NORMAL",
     "is_in_stock": true,
     "stock_reason": "JSON-LD (instock)",
-    "last_checked": "2026-11-30 19:36:09"
+    "last_checked": "2026-12-01 04:48:21"
   },
   "lg_rhx5008twb::Технополис (София)": {
     "appliance_id": "lg_rhx5008twb",
@@ -881,20 +881,20 @@
     "bf_status": "NORMAL",
     "is_in_stock": true,
     "stock_reason": "IN_STOCK",
-    "last_checked": "2026-11-30 19:36:09"
+    "last_checked": "2026-12-01 04:48:21"
   },
   "lg_rhx5008twb::Зора (София)": {
     "appliance_id": "lg_rhx5008twb",
     "appliance_name": "LG RHX5008TWB (8 кг, Dual Inverter 62 dB, 66 см дълбочина, Wi-Fi ThinQ, Клас B)",
     "store": "Зора (София)",
     "url": "https://zora.bg/product/rhx5008twb-8-kg-b-bial",
-    "price_eur": 619.0,
-    "price_bgn": 1210.66,
+    "price_eur": 719.0,
+    "price_bgn": 1406.24,
     "claimed_old_eur": null,
-    "bf_status": "REAL_DEAL",
+    "bf_status": "ABOVE_OCTOBER",
     "is_in_stock": true,
     "stock_reason": "JSON-LD (instock)",
-    "last_checked": "2026-11-30 19:36:09"
+    "last_checked": "2026-12-01 04:48:21"
   },
   "aeg_set_l6fbf50498_tr7c40698::Technovision София [Транспортен дефект]": {
     "appliance_id": "aeg_set_l6fbf50498_tr7c40698",
@@ -907,7 +907,7 @@
     "bf_status": "NORMAL",
     "is_in_stock": true,
     "stock_reason": "JSON-LD (instock)",
-    "last_checked": "2026-11-30 19:36:09"
+    "last_checked": "2026-12-01 04:48:21"
   },
   "bosch_set_wan28127_wth83v04::Technovision София [Транспортен дефект]": {
     "appliance_id": "bosch_set_wan28127_wth83v04",
@@ -920,6 +920,6 @@
     "bf_status": "NORMAL",
     "is_in_stock": true,
     "stock_reason": "JSON-LD (instock)",
-    "last_checked": "2026-11-30 19:36:09"
+    "last_checked": "2026-12-01 04:48:21"
   }
 }

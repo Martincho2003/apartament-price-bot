@@ -589,7 +589,7 @@ def check_stock_status(soup: BeautifulSoup, url: str, raw_html: str = "") -> tup
         for el in soup.select(".highlight-content, .product-highlight, .product-page-pricing, .product-page-vendor-details, .fs-14"):
             txt = el.get_text(" ", strip=True)
             m = re.search(
-                r"Предлаган и с доставка от:?\s*([A-Za-zА-Яа-я0-9_.\s-]+?)(?:\s+В наличност|\s+Няма наличност|\s+Гаранция|\s+Други|$)",
+                r"Предлаган и с доставка от:?\s*([A-Za-zА-Яа-я0-9_.\s-]+?)(?:\s+В наличност|\s+Няма наличност|\s+Последн|\s+Ограничен|\s+Изчерпан|\s+Гаранция|\s+Други|$)",
                 txt,
                 re.I,
             )
@@ -602,7 +602,7 @@ def check_stock_status(soup: BeautifulSoup, url: str, raw_html: str = "") -> tup
                 seller = vendor_link.get_text(strip=True).strip(" ,.")
         if not seller and raw_html:
             m2 = re.search(
-                r"Предлаган и с доставка от:?\s*(?:<[^>]+>\s*)*([A-Za-zА-Яа-я0-9_.\s-]+?)(?:\s*<|\s+В наличност)",
+                r"Предлаган и с доставка от:?\s*(?:<[^>]+>\s*)*([A-Za-zА-Яа-я0-9_.\s-]+?)(?:\s*<|\s+В наличност|\s+Последн|\s+Ограничен)",
                 raw_html,
                 re.I,
             )

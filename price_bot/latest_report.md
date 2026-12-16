@@ -1,7 +1,7 @@
-# Последен отчет от Ценовия Бот – Магазини в София (2026-12-16 17:28:02)
+# Последен отчет от Ценовия Бот – Магазини в София (2026-12-16 22:15:03)
 
 - **Проверени оферти в София:** 58 актуални + 13 запазени от предходна проверка
-- **Засечени промени в цените / наличностите (спрямо предходната проверка):** 1
+- **Засечени промени в цените / наличностите (спрямо предходната проверка):** 2
 
 | Уред | Магазин в София | Текуща цена | Средна Октомври (Т.2) | Статус / Наличност (Черен Петък) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -35,8 +35,8 @@
 | **Bosch Serie 6 WGG244Z5BY / WGG244Z2BY (9 кг, 1400 об/мин, EcoSilence Drive, Iron Assist, Клас A)** | [Вимакс (София) [Z5BY]](https://vimax.bg/peralnya-bosch-wgg244z5by-seria-6-1400-obr-min-9-kg.html) | **609.00 €** *(1191.10 лв.)* | 619.00 € | Нормална цена (-10.00 € / -1.6% спрямо октомври: 619.00 €) |
 | **Bosch Serie 6 WGG244Z5BY / WGG244Z2BY (9 кг, 1400 об/мин, EcoSilence Drive, Iron Assist, Клас A)** | [Релакс Техно (София) [Z5BY]](https://www.relaxbg.org/p/peralnya-bosch-wgg244z5by/) | **569.00 €** *(1112.87 лв.)* | 619.00 € | Нормална цена (-50.00 € / -8.1% спрямо октомври: 619.00 €) |
 | **Bosch Serie 6 WGG244Z5BY / WGG244Z2BY (9 кг, 1400 об/мин, EcoSilence Drive, Iron Assist, Клас A)** | [Техномаркет (София) [Z2BY]](https://www.technomarket.bg/peralni/bosch-wgg244z2by-09223819) | **549.00 €** *(1073.75 лв.)* | 619.00 € | 🔥 ИСТИНСКА ОФЕРТА! Под прага (550.00 €) и с -70.00 € (-11.3%) спрямо октомври! |
-| **Bosch Serie 6 WGG244Z5BY / WGG244Z2BY (9 кг, 1400 об/мин, EcoSilence Drive, Iron Assist, Клас A)** | [Зора (София) [Z2BY]](https://zora.bg/product/wgg244z2by) | **549.99 €** *(1075.69 лв.)* | 619.00 € | 🔥 ИСТИНСКА ОФЕРТА! Под прага (550.00 €) и с -69.01 € (-11.1%) спрямо октомври! |
-| **Bosch Serie 6 WGG244Z5BY / WGG244Z2BY (9 кг, 1400 об/мин, EcoSilence Drive, Iron Assist, Клас A)** | [Техмарт (София) [Z2BY]](https://techmart.bg/product/product/details/39162/category/709) | **549.00 €** *(1073.75 лв.)* | 619.00 € | 🔥 ИСТИНСКА ОФЕРТА! Под прага (550.00 €) и с -70.00 € (-11.3%) спрямо октомври! |
+| **Bosch Serie 6 WGG244Z5BY / WGG244Z2BY (9 кг, 1400 об/мин, EcoSilence Drive, Iron Assist, Клас A)** | [Зора (София) [Z2BY]](https://zora.bg/product/wgg244z2by) | **613.04 €** *(1199.00 лв.)* | 619.00 € | Нормална цена (-5.96 € / -1.0% спрямо октомври: 619.00 €) |
+| **Bosch Serie 6 WGG244Z5BY / WGG244Z2BY (9 кг, 1400 об/мин, EcoSilence Drive, Iron Assist, Клас A)** | [Техмарт (София) [Z2BY]](https://techmart.bg/product/product/details/39162/category/709) | **613.00 €** *(1198.92 лв.)* | 619.00 € | Нормална цена (-6.00 € / -1.0% спрямо октомври: 619.00 €) |
 | **Bosch Serie 6 WGG244Z5BY / WGG244Z2BY (9 кг, 1400 об/мин, EcoSilence Drive, Iron Assist, Клас A)** | [Вимакс (София) [Z2BY]](https://vimax.bg/peralnya-bosch-wgg244z2by-seria-6-1400-obr-min-9-kg.html) | **599.00 €** *(1171.54 лв.)* | 619.00 € | Нормална цена (-20.00 € / -3.2% спрямо октомври: 619.00 €) |
 | **Bosch Serie 6 WGG244Z5BY / WGG244Z2BY (9 кг, 1400 об/мин, EcoSilence Drive, Iron Assist, Клас A)** | [eMAG Шоурум (София) [Z2BY]](https://www.emag.bg/peralnja-bosch-9-kg-1400-ob-min-klas-a-motor-ecosilence-drive-bjal-wgg244z2by/pd/DC2JXPYBM/) | **619.99 €** *(1212.60 лв.)* <br>*(⏸️ Изчерпан в магазина)* | 619.00 € | ⏳ Последна проверка от 2026-12-06 21:27:11 (сайтът блокира облачния сървър на GitHub – от България се отваря нормално) |
 | **Bosch Serie 6 WGG244Z5BY / WGG244Z2BY (9 кг, 1400 об/мин, EcoSilence Drive, Iron Assist, Клас A)** | [Technovision София [Транспортен дефект, Z2BY]](https://technovision.bg/produkt/biala-tehnika/peralni/peralnq-bosch-wgg244z2by-seriq-6-9kg-1400-ob-min-iron-assist-activewater-plus/) | **593.10 €** *(1160.00 лв.)* | 619.00 € | Нормална цена (-25.90 € / -4.2% спрямо октомври: 619.00 €) |

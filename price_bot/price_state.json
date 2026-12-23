@@ -23,7 +23,7 @@
     "bf_status": "NORMAL",
     "is_in_stock": true,
     "stock_reason": "IN_STOCK",
-    "last_checked": "2026-12-23 14:10:23"
+    "last_checked": "2026-12-23 20:00:41"
   },
   "aeg_ffb73527zm::Зора (София)": {
     "appliance_id": "aeg_ffb73527zm",
@@ -49,7 +49,7 @@
     "bf_status": "NORMAL",
     "is_in_stock": true,
     "stock_reason": "JSON-LD (instock)",
-    "last_checked": "2026-12-23 14:10:23"
+    "last_checked": "2026-12-23 20:00:41"
   },
   "aeg_ffb73527zm::eMAG Шоурум (София)": {
     "appliance_id": "aeg_ffb73527zm",
@@ -127,7 +127,7 @@
     "bf_status": "NORMAL",
     "is_in_stock": true,
     "stock_reason": "IN_STOCK",
-    "last_checked": "2026-12-23 14:10:23"
+    "last_checked": "2026-12-23 20:00:41"
   },
   "aeg_lwr98165nxe::Зора (София)": {
     "appliance_id": "aeg_lwr98165nxe",
@@ -166,7 +166,7 @@
     "bf_status": "NORMAL",
     "is_in_stock": true,
     "stock_reason": "JSON-LD (instock)",
-    "last_checked": "2026-12-23 14:10:23"
+    "last_checked": "2026-12-23 20:00:41"
   },
   "aeg_lwr98165nxe::Вимакс (София)": {
     "appliance_id": "aeg_lwr98165nxe",
@@ -179,7 +179,7 @@
     "bf_status": "NORMAL",
     "is_in_stock": true,
     "stock_reason": "JSON-LD (instock)",
-    "last_checked": "2026-12-23 14:10:23"
+    "last_checked": "2026-12-23 20:00:41"
   },
   "aeg_lwr98165nxe::Релакс Техно (София)": {
     "appliance_id": "aeg_lwr98165nxe",
@@ -192,7 +192,7 @@
     "bf_status": "NORMAL",
     "is_in_stock": true,
     "stock_reason": "JSON-LD (instock)",
-    "last_checked": "2026-12-23 14:10:23"
+    "last_checked": "2026-12-23 20:00:41"
   },
   "aeg_lwr98165nxe::eMAG Шоурум (София)": {
     "appliance_id": "aeg_lwr98165nxe",
@@ -270,7 +270,7 @@
     "bf_status": "NORMAL",
     "is_in_stock": true,
     "stock_reason": "IN_STOCK",
-    "last_checked": "2026-12-23 14:10:23"
+    "last_checked": "2026-12-23 20:00:41"
   },
   "samsung_ww90cgc04dable::Зора (София)": {
     "appliance_id": "samsung_ww90cgc04dable",
@@ -309,7 +309,7 @@
     "bf_status": "NORMAL",
     "is_in_stock": true,
     "stock_reason": "JSON-LD (instock)",
-    "last_checked": "2026-12-23 14:10:23"
+    "last_checked": "2026-12-23 20:00:41"
   },
   "samsung_ww90cgc04dable::eMAG Шоурум (София)": {
     "appliance_id": "samsung_ww90cgc04dable",
@@ -361,7 +361,7 @@
     "bf_status": "NORMAL",
     "is_in_stock": true,
     "stock_reason": "JSON-LD (instock)",
-    "last_checked": "2026-12-23 14:10:23"
+    "last_checked": "2026-12-23 20:00:41"
   },
   "bosch_wgg244z5by::Релакс Техно (София) [Z5BY]": {
     "appliance_id": "bosch_wgg244z5by",
@@ -374,7 +374,7 @@
     "bf_status": "NORMAL",
     "is_in_stock": true,
     "stock_reason": "JSON-LD (instock)",
-    "last_checked": "2026-12-23 14:10:23"
+    "last_checked": "2026-12-23 20:00:41"
   },
   "bosch_wgg244z5by::Техномаркет (София) [Z2BY]": {
     "appliance_id": "bosch_wgg244z5by",
@@ -387,7 +387,7 @@
     "bf_status": "NORMAL",
     "is_in_stock": true,
     "stock_reason": "IN_STOCK",
-    "last_checked": "2026-12-23 14:10:23"
+    "last_checked": "2026-12-23 20:00:41"
   },
   "bosch_wgg244z5by::Зора (София) [Z2BY]": {
     "appliance_id": "bosch_wgg244z5by",
@@ -413,7 +413,7 @@
     "bf_status": "NORMAL",
     "is_in_stock": true,
     "stock_reason": "JSON-LD (instock)",
-    "last_checked": "2026-12-23 14:10:23"
+    "last_checked": "2026-12-23 20:00:41"
   },
   "bosch_wgg244z5by::Вимакс (София) [Z2BY]": {
     "appliance_id": "bosch_wgg244z5by",
@@ -426,7 +426,7 @@
     "bf_status": "NORMAL",
     "is_in_stock": true,
     "stock_reason": "IN_STOCK",
-    "last_checked": "2026-12-23 14:10:23"
+    "last_checked": "2026-12-23 20:00:41"
   },
   "bosch_wgg244z5by::eMAG Шоурум (София) [Z2BY]": {
     "appliance_id": "bosch_wgg244z5by",
@@ -478,7 +478,7 @@
     "bf_status": "REAL_DEAL",
     "is_in_stock": true,
     "stock_reason": "IN_STOCK",
-    "last_checked": "2026-12-23 14:10:23"
+    "last_checked": "2026-12-23 20:00:41"
   },
   "lg_f4wr509sww::Техмарт (София)": {
     "appliance_id": "lg_f4wr509sww",
@@ -491,7 +491,7 @@
     "bf_status": "NORMAL",
     "is_in_stock": true,
     "stock_reason": "JSON-LD (instock)",
-    "last_checked": "2026-12-23 14:10:23"
+    "last_checked": "2026-12-23 20:00:41"
   },
   "lg_f4wr509sww::eMAG Шоурум (София)": {
     "appliance_id": "lg_f4wr509sww",
@@ -582,7 +582,7 @@
     "bf_status": "NORMAL",
     "is_in_stock": true,
     "stock_reason": "IN_STOCK",
-    "last_checked": "2026-12-23 14:10:23"
+    "last_checked": "2026-12-23 20:00:41"
   },
   "samsung_dv90dg6845::Техномаркет (София) [LBU4 Черна]": {
     "appliance_id": "samsung_dv90dg6845",
@@ -595,7 +595,7 @@
     "bf_status": "ABOVE_OCTOBER",
     "is_in_stock": true,
     "stock_reason": "IN_STOCK",
-    "last_checked": "2026-12-23 14:10:23"
+    "last_checked": "2026-12-23 20:00:41"
   },
   "samsung_dv90dg6845::Зора (София) [LKU4 Бяла]": {
     "appliance_id": "samsung_dv90dg6845",
@@ -634,7 +634,7 @@
     "bf_status": "NORMAL",
     "is_in_stock": true,
     "stock_reason": "JSON-LD (instock)",
-    "last_checked": "2026-12-23 14:10:23"
+    "last_checked": "2026-12-23 20:00:41"
   },
   "samsung_dv90dg6845::Техмарт (София) [LBU4 Черна]": {
     "appliance_id": "samsung_dv90dg6845",
@@ -647,7 +647,7 @@
     "bf_status": "ABOVE_OCTOBER",
     "is_in_stock": true,
     "stock_reason": "JSON-LD (instock)",
-    "last_checked": "2026-12-23 14:10:23"
+    "last_checked": "2026-12-23 20:00:41"
   },
   "samsung_dv90dg6845::eMAG Шоурум (София) [LKU4 Бяла]": {
     "appliance_id": "samsung_dv90dg6845",
@@ -686,7 +686,7 @@
     "bf_status": "NORMAL",
     "is_in_stock": true,
     "stock_reason": "IN_STOCK",
-    "last_checked": "2026-12-23 14:10:23"
+    "last_checked": "2026-12-23 20:00:41"
   },
   "bosch_wth85209by::Зора (София)": {
     "appliance_id": "bosch_wth85209by",
@@ -712,7 +712,7 @@
     "bf_status": "NORMAL",
     "is_in_stock": true,
     "stock_reason": "JSON-LD (instock)",
-    "last_checked": "2026-12-23 14:10:23"
+    "last_checked": "2026-12-23 20:00:41"
   },
   "bosch_wth85209by::Вимакс (София)": {
     "appliance_id": "bosch_wth85209by",
@@ -725,7 +725,7 @@
     "bf_status": "ABOVE_OCTOBER",
     "is_in_stock": true,
     "stock_reason": "IN_STOCK",
-    "last_checked": "2026-12-23 14:10:23"
+    "last_checked": "2026-12-23 20:00:41"
   },
   "bosch_wth85209by::Релакс Техно (София)": {
     "appliance_id": "bosch_wth85209by",
@@ -738,7 +738,7 @@
     "bf_status": "NORMAL",
     "is_in_stock": true,
     "stock_reason": "JSON-LD (instock)",
-    "last_checked": "2026-12-23 14:10:23"
+    "last_checked": "2026-12-23 20:00:41"
   },
   "bosch_wth85209by::eMAG Шоурум (София)": {
     "appliance_id": "bosch_wth85209by",
@@ -790,7 +790,7 @@
     "bf_status": "ABOVE_OCTOBER",
     "is_in_stock": true,
     "stock_reason": "IN_STOCK",
-    "last_checked": "2026-12-23 14:10:23"
+    "last_checked": "2026-12-23 20:00:41"
   },
   "bosch_wqg24101by::Зора (София)": {
     "appliance_id": "bosch_wqg24101by",
@@ -829,7 +829,7 @@
     "bf_status": "NORMAL",
     "is_in_stock": true,
     "stock_reason": "JSON-LD (instock)",
-    "last_checked": "2026-12-23 14:10:23"
+    "last_checked": "2026-12-23 20:00:41"
   },
   "bosch_wqg24101by::Релакс Техно (София)": {
     "appliance_id": "bosch_wqg24101by",
@@ -842,7 +842,7 @@
     "bf_status": "NORMAL",
     "is_in_stock": true,
     "stock_reason": "JSON-LD (instock)",
-    "last_checked": "2026-12-23 14:10:23"
+    "last_checked": "2026-12-23 20:00:41"
   },
   "bosch_wqg24101by::eMAG Шоурум (София)": {
     "appliance_id": "bosch_wqg24101by",

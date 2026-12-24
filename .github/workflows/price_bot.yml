@@ -2,11 +2,9 @@ name: Sofia Appliance Price Monitor
 
 on:
   schedule:
-    # Работи 2 пъти на ден:
-    # 06:30 UTC = 08:30 сутрин българско време
-    # 14:30 UTC = 16:30 следобед българско време
+    # Работи 1 път на ден:
+    # 06:27 UTC = 08:27 сутрин българско време (зим.)
     - cron: '27 6 * * *'
-    - cron: '27 14 * * *'
   workflow_dispatch:
     inputs:
       force_email:

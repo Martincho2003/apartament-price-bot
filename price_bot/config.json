@@ -2,10 +2,9 @@
   "currency": "EUR",
   "bgn_to_eur_rate": 1.95583,
   "check_schedule": {
-    "frequency": "2x daily (08:30 сутрин и 16:30 следобед българско време)",
+    "frequency": "1x daily (08:27 сутрин българско време)",
     "cron_utc": [
-      "30 6 * * *",
-      "30 14 * * *"
+      "27 6 * * *"
     ]
   },
   "stores_monitored": [
